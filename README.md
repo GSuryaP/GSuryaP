@@ -113,6 +113,13 @@
 
 ---
  
+### LeetCode Dashboard
+
+<div align="center">
+<a href="https://leetcode.com/u/gsurya_05/" target="_blank"><img src="https://leetcard.jacoblin.cool/gsurya_05?theme=dark&font=Baloo&ext=activity" alt="gsurya_05 LeetCode dashboard with total, easy, medium, hard and activity" width="495" /></a>
+</div>
+
+---
 ### Contributions & Streak  
 
 <p align="center"> 
@@ -121,6 +128,13 @@
     <img src="https://github-stats-extended.vercel.app/api?username=gsuryap&show_icons=true&theme=tokyonight" height="180" alt="GitHub Stats" /> 
 </p>  
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gsuryap&theme=tokyonight&border_color=e4e2e2" alt="Repositories per language" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gsuryap&theme=tokyonight&border_color=e4e2e2" alt="Contribution and language summary" height="180" />
+</p>
 
 <p align="center">
   <picture>
