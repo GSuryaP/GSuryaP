@@ -144,7 +144,6 @@
   </picture>
 </p> -->
 
----
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9ece6a,50:7aa2f7,100:1a1b27&height=120&section=footer" width="100%" alt="" />
 </p>
