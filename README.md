@@ -136,13 +136,13 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gsuryap&theme=tokyonight&border_color=e4e2e2" alt="Contribution and language summary" height="180" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GSuryaP/GSuryaP/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GSuryaP/GSuryaP/output/github-snake.svg" />
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/GSuryaP/GSuryaP/output/github-snake.svg" />
   </picture>
-</p>
+</p> -->
 
 ---
 <p align="center">
